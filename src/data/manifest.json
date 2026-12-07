@@ -1,0 +1,2717 @@
+{
+  "stats": {
+    "totalDocs": 143,
+    "totalChapters": 20,
+    "totalWords": 539281
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Start Here",
+      "items": [
+        {
+          "slug": "",
+          "filePath": "README.md",
+          "title": "🧠 AI System Design Guide",
+          "sectionId": "overview",
+          "sectionTitle": "Start Here",
+          "words": 2876,
+          "readingMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "00-interview-prep",
+      "title": "00 · Interview Prep",
+      "items": [
+        {
+          "slug": "00-interview-prep/README",
+          "filePath": "00-interview-prep/README.md",
+          "title": "AI System Design Interview Preparation",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 1104,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "00-interview-prep/01-question-bank",
+          "filePath": "00-interview-prep/01-question-bank.md",
+          "title": "AI System Design Interview Question Bank",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 98190,
+          "readingMinutes": 447
+        },
+        {
+          "slug": "00-interview-prep/02-answer-frameworks",
+          "filePath": "00-interview-prep/02-answer-frameworks.md",
+          "title": "Answer Frameworks for AI System Design Interviews",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 1203,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "00-interview-prep/03-common-pitfalls",
+          "filePath": "00-interview-prep/03-common-pitfalls.md",
+          "title": "Common Pitfalls in AI System Design Interviews",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 2138,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "00-interview-prep/04-whiteboard-exercises",
+          "filePath": "00-interview-prep/04-whiteboard-exercises.md",
+          "title": "Whiteboard Exercises for AI System Design",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 855,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "00-interview-prep/05-behavioral-for-ai-roles",
+          "filePath": "00-interview-prep/05-behavioral-for-ai-roles.md",
+          "title": "Behavioral Questions for AI/ML Roles",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 4516,
+          "readingMinutes": 21
+        },
+        {
+          "slug": "00-interview-prep/06-job-market-trends-2026",
+          "filePath": "00-interview-prep/06-job-market-trends-2026.md",
+          "title": "AI Job Market Trends - November 2026",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 11615,
+          "readingMinutes": 53
+        },
+        {
+          "slug": "00-interview-prep/07-faq",
+          "filePath": "00-interview-prep/07-faq.md",
+          "title": "Frequently Asked Questions: AI Engineering, RAG, and Agents",
+          "sectionId": "00-interview-prep",
+          "sectionTitle": "00 · Interview Prep",
+          "words": 6512,
+          "readingMinutes": 30
+        }
+      ]
+    },
+    {
+      "id": "01-foundations",
+      "title": "01 · Foundations",
+      "items": [
+        {
+          "slug": "01-foundations/01-llm-internals",
+          "filePath": "01-foundations/01-llm-internals.md",
+          "title": "LLM Internals",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 2780,
+          "readingMinutes": 13
+        },
+        {
+          "slug": "01-foundations/02-tokenization-deep-dive",
+          "filePath": "01-foundations/02-tokenization-deep-dive.md",
+          "title": "Tokenization Deep Dive",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 2103,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "01-foundations/03-attention-mechanisms",
+          "filePath": "01-foundations/03-attention-mechanisms.md",
+          "title": "Attention Mechanisms",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 3223,
+          "readingMinutes": 15
+        },
+        {
+          "slug": "01-foundations/04-transformer-architecture",
+          "filePath": "01-foundations/04-transformer-architecture.md",
+          "title": "Transformer Architecture",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 1800,
+          "readingMinutes": 9
+        },
+        {
+          "slug": "01-foundations/05-embeddings-and-vector-spaces",
+          "filePath": "01-foundations/05-embeddings-and-vector-spaces.md",
+          "title": "Embeddings and Vector Spaces",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 3042,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "01-foundations/06-inference-pipeline",
+          "filePath": "01-foundations/06-inference-pipeline.md",
+          "title": "Inference Pipeline",
+          "sectionId": "01-foundations",
+          "sectionTitle": "01 · Foundations",
+          "words": 2211,
+          "readingMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "02-model-landscape",
+      "title": "02 · Model Landscape",
+      "items": [
+        {
+          "slug": "02-model-landscape/01-model-taxonomy",
+          "filePath": "02-model-landscape/01-model-taxonomy.md",
+          "title": "Model Taxonomy",
+          "sectionId": "02-model-landscape",
+          "sectionTitle": "02 · Model Landscape",
+          "words": 28386,
+          "readingMinutes": 130
+        },
+        {
+          "slug": "02-model-landscape/02-capability-assessment",
+          "filePath": "02-model-landscape/02-capability-assessment.md",
+          "title": "Capability Assessment",
+          "sectionId": "02-model-landscape",
+          "sectionTitle": "02 · Model Landscape",
+          "words": 2922,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "02-model-landscape/03-pricing-and-costs",
+          "filePath": "02-model-landscape/03-pricing-and-costs.md",
+          "title": "Pricing and Costs",
+          "sectionId": "02-model-landscape",
+          "sectionTitle": "02 · Model Landscape",
+          "words": 11258,
+          "readingMinutes": 52
+        },
+        {
+          "slug": "02-model-landscape/04-model-selection-guide",
+          "filePath": "02-model-landscape/04-model-selection-guide.md",
+          "title": "Model Selection Guide",
+          "sectionId": "02-model-landscape",
+          "sectionTitle": "02 · Model Landscape",
+          "words": 5031,
+          "readingMinutes": 23
+        }
+      ]
+    },
+    {
+      "id": "03-training-and-adaptation",
+      "title": "03 · Training & Adaptation",
+      "items": [
+        {
+          "slug": "03-training-and-adaptation/01-pretraining-basics",
+          "filePath": "03-training-and-adaptation/01-pretraining-basics.md",
+          "title": "Pretraining Basics",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1302,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "03-training-and-adaptation/02-fine-tuning-strategies",
+          "filePath": "03-training-and-adaptation/02-fine-tuning-strategies.md",
+          "title": "Fine-Tuning Strategies",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1448,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "03-training-and-adaptation/03-lora-qlora-peft",
+          "filePath": "03-training-and-adaptation/03-lora-qlora-peft.md",
+          "title": "LoRA, QLoRA, and PEFT",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1000,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "03-training-and-adaptation/04-rlhf-and-dpo",
+          "filePath": "03-training-and-adaptation/04-rlhf-and-dpo.md",
+          "title": "RLHF and DPO (Alignment)",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1172,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "03-training-and-adaptation/05-knowledge-distillation",
+          "filePath": "03-training-and-adaptation/05-knowledge-distillation.md",
+          "title": "Knowledge Distillation",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1505,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "03-training-and-adaptation/06-synthetic-data-generation",
+          "filePath": "03-training-and-adaptation/06-synthetic-data-generation.md",
+          "title": "Synthetic Data Generation",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 959,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "03-training-and-adaptation/07-quantization-deep-dive",
+          "filePath": "03-training-and-adaptation/07-quantization-deep-dive.md",
+          "title": "Quantization Deep Dive",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 1655,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "03-training-and-adaptation/08-rlvr-and-reasoning-models",
+          "filePath": "03-training-and-adaptation/08-rlvr-and-reasoning-models.md",
+          "title": "Training Reasoning Models: RLVR and GRPO",
+          "sectionId": "03-training-and-adaptation",
+          "sectionTitle": "03 · Training & Adaptation",
+          "words": 4406,
+          "readingMinutes": 21
+        }
+      ]
+    },
+    {
+      "id": "04-inference-optimization",
+      "title": "04 · Inference Optimization",
+      "items": [
+        {
+          "slug": "04-inference-optimization/01-inference-fundamentals",
+          "filePath": "04-inference-optimization/01-inference-fundamentals.md",
+          "title": "Inference Fundamentals",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 1357,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "04-inference-optimization/02-kv-cache-and-context-caching",
+          "filePath": "04-inference-optimization/02-kv-cache-and-context-caching.md",
+          "title": "KV Cache and Context Caching",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 1170,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "04-inference-optimization/03-speculative-decoding",
+          "filePath": "04-inference-optimization/03-speculative-decoding.md",
+          "title": "Speculative Decoding",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 1573,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "04-inference-optimization/04-batching-strategies",
+          "filePath": "04-inference-optimization/04-batching-strategies.md",
+          "title": "Batching Strategies",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 1063,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "04-inference-optimization/05-paged-attention",
+          "filePath": "04-inference-optimization/05-paged-attention.md",
+          "title": "PagedAttention",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 805,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "04-inference-optimization/06-serving-infrastructure",
+          "filePath": "04-inference-optimization/06-serving-infrastructure.md",
+          "title": "Serving Infrastructure",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 5147,
+          "readingMinutes": 24
+        },
+        {
+          "slug": "04-inference-optimization/07-cost-optimization-playbook",
+          "filePath": "04-inference-optimization/07-cost-optimization-playbook.md",
+          "title": "Cost Optimization Playbook",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 2513,
+          "readingMinutes": 12
+        },
+        {
+          "slug": "04-inference-optimization/08-diffusion-llms",
+          "filePath": "04-inference-optimization/08-diffusion-llms.md",
+          "title": "Diffusion Language Models",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 2020,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "04-inference-optimization/09-on-device-and-edge-deployment",
+          "filePath": "04-inference-optimization/09-on-device-and-edge-deployment.md",
+          "title": "On-Device and Edge Deployment",
+          "sectionId": "04-inference-optimization",
+          "sectionTitle": "04 · Inference Optimization",
+          "words": 3503,
+          "readingMinutes": 16
+        }
+      ]
+    },
+    {
+      "id": "05-prompting-and-context",
+      "title": "05 · Prompting & Context",
+      "items": [
+        {
+          "slug": "05-prompting-and-context/01-prompt-engineering-fundamentals",
+          "filePath": "05-prompting-and-context/01-prompt-engineering-fundamentals.md",
+          "title": "Prompt Engineering Fundamentals",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1483,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "05-prompting-and-context/02-few-shot-and-icl",
+          "filePath": "05-prompting-and-context/02-few-shot-and-icl.md",
+          "title": "Few-Shot and In-Context Learning (ICL)",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1067,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "05-prompting-and-context/03-chain-of-thought",
+          "filePath": "05-prompting-and-context/03-chain-of-thought.md",
+          "title": "Chain-of-Thought (CoT)",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1515,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "05-prompting-and-context/04-tree-of-thought",
+          "filePath": "05-prompting-and-context/04-tree-of-thought.md",
+          "title": "Tree-of-Thought (ToT)",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 906,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "05-prompting-and-context/05-context-engineering",
+          "filePath": "05-prompting-and-context/05-context-engineering.md",
+          "title": "Context Engineering",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 3674,
+          "readingMinutes": 17
+        },
+        {
+          "slug": "05-prompting-and-context/06-structured-generation",
+          "filePath": "05-prompting-and-context/06-structured-generation.md",
+          "title": "Structured Generation",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1317,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "05-prompting-and-context/07-prompt-optimization-dspy",
+          "filePath": "05-prompting-and-context/07-prompt-optimization-dspy.md",
+          "title": "Prompt Optimization (DSPy)",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1072,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "05-prompting-and-context/08-prompt-injection-defense",
+          "filePath": "05-prompting-and-context/08-prompt-injection-defense.md",
+          "title": "Prompt Injection and Defense",
+          "sectionId": "05-prompting-and-context",
+          "sectionTitle": "05 · Prompting & Context",
+          "words": 1768,
+          "readingMinutes": 9
+        }
+      ]
+    },
+    {
+      "id": "06-retrieval-systems",
+      "title": "06 · Retrieval Systems",
+      "items": [
+        {
+          "slug": "06-retrieval-systems/01-rag-fundamentals",
+          "filePath": "06-retrieval-systems/01-rag-fundamentals.md",
+          "title": "RAG Fundamentals",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1710,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "06-retrieval-systems/02-chunking-strategies",
+          "filePath": "06-retrieval-systems/02-chunking-strategies.md",
+          "title": "Chunking Strategies",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1132,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "06-retrieval-systems/03-embedding-models",
+          "filePath": "06-retrieval-systems/03-embedding-models.md",
+          "title": "Embedding Models",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 2174,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "06-retrieval-systems/04-vector-databases",
+          "filePath": "06-retrieval-systems/04-vector-databases.md",
+          "title": "Vector Databases",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1657,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "06-retrieval-systems/05-hybrid-search",
+          "filePath": "06-retrieval-systems/05-hybrid-search.md",
+          "title": "Hybrid Search",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1678,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "06-retrieval-systems/06-reranking-strategies",
+          "filePath": "06-retrieval-systems/06-reranking-strategies.md",
+          "title": "Reranking Strategies",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 2359,
+          "readingMinutes": 11
+        },
+        {
+          "slug": "06-retrieval-systems/07-graph-rag",
+          "filePath": "06-retrieval-systems/07-graph-rag.md",
+          "title": "GraphRAG",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1781,
+          "readingMinutes": 9
+        },
+        {
+          "slug": "06-retrieval-systems/08-agentic-rag",
+          "filePath": "06-retrieval-systems/08-agentic-rag.md",
+          "title": "Agentic RAG",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 1663,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "06-retrieval-systems/09-advanced-retrieval-patterns",
+          "filePath": "06-retrieval-systems/09-advanced-retrieval-patterns.md",
+          "title": "Advanced Retrieval Patterns",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 888,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "06-retrieval-systems/10-contextual-retrieval",
+          "filePath": "06-retrieval-systems/10-contextual-retrieval.md",
+          "title": "Contextual Retrieval",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 2723,
+          "readingMinutes": 13
+        },
+        {
+          "slug": "06-retrieval-systems/11-late-interaction-colbert",
+          "filePath": "06-retrieval-systems/11-late-interaction-colbert.md",
+          "title": "Late Interaction & ColBERT",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 2515,
+          "readingMinutes": 12
+        },
+        {
+          "slug": "06-retrieval-systems/12-multimodal-rag",
+          "filePath": "06-retrieval-systems/12-multimodal-rag.md",
+          "title": "Multi-Modal RAG",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 3249,
+          "readingMinutes": 15
+        },
+        {
+          "slug": "06-retrieval-systems/13-rag-evaluation-patterns",
+          "filePath": "06-retrieval-systems/13-rag-evaluation-patterns.md",
+          "title": "RAG Evaluation Patterns",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 2908,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "06-retrieval-systems/14-production-rag-at-scale",
+          "filePath": "06-retrieval-systems/14-production-rag-at-scale.md",
+          "title": "Production RAG at Scale",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 4456,
+          "readingMinutes": 21
+        },
+        {
+          "slug": "06-retrieval-systems/15-data-engineering-for-ai",
+          "filePath": "06-retrieval-systems/15-data-engineering-for-ai.md",
+          "title": "Data Engineering for AI",
+          "sectionId": "06-retrieval-systems",
+          "sectionTitle": "06 · Retrieval Systems",
+          "words": 3245,
+          "readingMinutes": 15
+        }
+      ]
+    },
+    {
+      "id": "07-agentic-systems",
+      "title": "07 · Agentic Systems",
+      "items": [
+        {
+          "slug": "07-agentic-systems/README",
+          "filePath": "07-agentic-systems/README.md",
+          "title": "Agentic Systems",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 628,
+          "readingMinutes": 3
+        },
+        {
+          "slug": "07-agentic-systems/01-agent-fundamentals",
+          "filePath": "07-agentic-systems/01-agent-fundamentals.md",
+          "title": "Agent Fundamentals",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 1116,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "07-agentic-systems/02-reasoning-loops-react-and-beyond",
+          "filePath": "07-agentic-systems/02-reasoning-loops-react-and-beyond.md",
+          "title": "Reasoning Loops: ReAct and Beyond",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 703,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "07-agentic-systems/03-tool-use-and-mcp",
+          "filePath": "07-agentic-systems/03-tool-use-and-mcp.md",
+          "title": "Tool Use and MCP",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 10544,
+          "readingMinutes": 48
+        },
+        {
+          "slug": "07-agentic-systems/04-multi-agent-orchestration",
+          "filePath": "07-agentic-systems/04-multi-agent-orchestration.md",
+          "title": "Multi-Agent Orchestration",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 2425,
+          "readingMinutes": 12
+        },
+        {
+          "slug": "07-agentic-systems/05-agent-memory-and-state",
+          "filePath": "07-agentic-systems/05-agent-memory-and-state.md",
+          "title": "Agent Memory and State",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 5281,
+          "readingMinutes": 25
+        },
+        {
+          "slug": "07-agentic-systems/06-planning-and-decomposition",
+          "filePath": "07-agentic-systems/06-planning-and-decomposition.md",
+          "title": "Planning and Decomposition",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 1039,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "07-agentic-systems/07-error-handling-and-recovery",
+          "filePath": "07-agentic-systems/07-error-handling-and-recovery.md",
+          "title": "Error Handling and Recovery",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 1208,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "07-agentic-systems/08-human-in-the-loop-patterns",
+          "filePath": "07-agentic-systems/08-human-in-the-loop-patterns.md",
+          "title": "Human-in-the-Loop Patterns",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 2687,
+          "readingMinutes": 13
+        },
+        {
+          "slug": "07-agentic-systems/09-agentic-security-and-sandboxing",
+          "filePath": "07-agentic-systems/09-agentic-security-and-sandboxing.md",
+          "title": "Agentic Security and Sandboxing",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 5354,
+          "readingMinutes": 25
+        },
+        {
+          "slug": "07-agentic-systems/10-evaluating-agentic-systems",
+          "filePath": "07-agentic-systems/10-evaluating-agentic-systems.md",
+          "title": "Evaluating Agentic Systems",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 2335,
+          "readingMinutes": 11
+        },
+        {
+          "slug": "07-agentic-systems/11-durable-execution",
+          "filePath": "07-agentic-systems/11-durable-execution.md",
+          "title": "Durable Execution for Long-Running Agents",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 2932,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "07-agentic-systems/12-loop-engineering",
+          "filePath": "07-agentic-systems/12-loop-engineering.md",
+          "title": "Loop Engineering",
+          "sectionId": "07-agentic-systems",
+          "sectionTitle": "07 · Agentic Systems",
+          "words": 4865,
+          "readingMinutes": 23
+        }
+      ]
+    },
+    {
+      "id": "08-memory-and-state",
+      "title": "08 · Memory & State",
+      "items": [
+        {
+          "slug": "08-memory-and-state/01-memory-architectures",
+          "filePath": "08-memory-and-state/01-memory-architectures.md",
+          "title": "Memory Architectures",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1596,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "08-memory-and-state/02-short-term-context",
+          "filePath": "08-memory-and-state/02-short-term-context.md",
+          "title": "Short-Term Context Management",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1025,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "08-memory-and-state/03-long-term-memory",
+          "filePath": "08-memory-and-state/03-long-term-memory.md",
+          "title": "Long-Term Memory",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1056,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "08-memory-and-state/04-agentic-memory-mem0",
+          "filePath": "08-memory-and-state/04-agentic-memory-mem0.md",
+          "title": "Agentic Memory with Mem0",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1030,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "08-memory-and-state/05-semantic-caching",
+          "filePath": "08-memory-and-state/05-semantic-caching.md",
+          "title": "Semantic Caching",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1219,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "08-memory-and-state/06-state-management-patterns",
+          "filePath": "08-memory-and-state/06-state-management-patterns.md",
+          "title": "State Management Patterns",
+          "sectionId": "08-memory-and-state",
+          "sectionTitle": "08 · Memory & State",
+          "words": 1176,
+          "readingMinutes": 6
+        }
+      ]
+    },
+    {
+      "id": "09-frameworks-and-tools",
+      "title": "09 · Frameworks & Tools",
+      "items": [
+        {
+          "slug": "09-frameworks-and-tools/01-langchain-deep-dive",
+          "filePath": "09-frameworks-and-tools/01-langchain-deep-dive.md",
+          "title": "LangChain Deep Dive",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 1537,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "09-frameworks-and-tools/02-langgraph-orchestration",
+          "filePath": "09-frameworks-and-tools/02-langgraph-orchestration.md",
+          "title": "LangGraph Orchestration",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 1080,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "09-frameworks-and-tools/03-langsmith-observability",
+          "filePath": "09-frameworks-and-tools/03-langsmith-observability.md",
+          "title": "LangSmith Observability",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 1266,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "09-frameworks-and-tools/04-llamaindex",
+          "filePath": "09-frameworks-and-tools/04-llamaindex.md",
+          "title": "LlamaIndex",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 1425,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "09-frameworks-and-tools/05-dspy",
+          "filePath": "09-frameworks-and-tools/05-dspy.md",
+          "title": "DSPy: Programming Language Models",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 1396,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "09-frameworks-and-tools/06-semantic-kernel",
+          "filePath": "09-frameworks-and-tools/06-semantic-kernel.md",
+          "title": "Semantic Kernel",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 783,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "09-frameworks-and-tools/07-autogen-crewai",
+          "filePath": "09-frameworks-and-tools/07-autogen-crewai.md",
+          "title": "Microsoft Agent Framework, CrewAI, and the Agent SDK Landscape",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 3758,
+          "readingMinutes": 18
+        },
+        {
+          "slug": "09-frameworks-and-tools/08-framework-selection-guide",
+          "filePath": "09-frameworks-and-tools/08-framework-selection-guide.md",
+          "title": "Framework Selection Guide",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 2408,
+          "readingMinutes": 11
+        },
+        {
+          "slug": "09-frameworks-and-tools/09-claude-code",
+          "filePath": "09-frameworks-and-tools/09-claude-code.md",
+          "title": "Claude Code: The Autonomous Coding Agent",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 4182,
+          "readingMinutes": 20
+        },
+        {
+          "slug": "09-frameworks-and-tools/10-opencoderguide",
+          "filePath": "09-frameworks-and-tools/10-opencoderguide.md",
+          "title": "OpenCoder: AI Coding Agents Landscape",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 5383,
+          "readingMinutes": 25
+        },
+        {
+          "slug": "09-frameworks-and-tools/11-pydantic-ai-and-mastra",
+          "filePath": "09-frameworks-and-tools/11-pydantic-ai-and-mastra.md",
+          "title": "Pydantic AI and Mastra: Typed Agent Frameworks (2026)",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 2540,
+          "readingMinutes": 12
+        },
+        {
+          "slug": "09-frameworks-and-tools/12-navigating-framework-churn",
+          "filePath": "09-frameworks-and-tools/12-navigating-framework-churn.md",
+          "title": "Navigating Framework Churn",
+          "sectionId": "09-frameworks-and-tools",
+          "sectionTitle": "09 · Frameworks & Tools",
+          "words": 4724,
+          "readingMinutes": 22
+        }
+      ]
+    },
+    {
+      "id": "10-document-processing",
+      "title": "10 · Document Processing",
+      "items": [
+        {
+          "slug": "10-document-processing/01-ocr-and-layout",
+          "filePath": "10-document-processing/01-ocr-and-layout.md",
+          "title": "OCR and Layout Analysis",
+          "sectionId": "10-document-processing",
+          "sectionTitle": "10 · Document Processing",
+          "words": 2564,
+          "readingMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "11-infrastructure-and-mlops",
+      "title": "11 · Infrastructure & MLOps",
+      "items": [
+        {
+          "slug": "11-infrastructure-and-mlops/01-llm-infrastructure",
+          "filePath": "11-infrastructure-and-mlops/01-llm-infrastructure.md",
+          "title": "LLM Infrastructure",
+          "sectionId": "11-infrastructure-and-mlops",
+          "sectionTitle": "11 · Infrastructure & MLOps",
+          "words": 5408,
+          "readingMinutes": 25
+        },
+        {
+          "slug": "11-infrastructure-and-mlops/02-cicd",
+          "filePath": "11-infrastructure-and-mlops/02-cicd.md",
+          "title": "CI/CD for LLM Applications",
+          "sectionId": "11-infrastructure-and-mlops",
+          "sectionTitle": "11 · Infrastructure & MLOps",
+          "words": 1922,
+          "readingMinutes": 9
+        },
+        {
+          "slug": "11-infrastructure-and-mlops/03-ai-gateways-and-model-routing",
+          "filePath": "11-infrastructure-and-mlops/03-ai-gateways-and-model-routing.md",
+          "title": "AI Gateways and Model Routing",
+          "sectionId": "11-infrastructure-and-mlops",
+          "sectionTitle": "11 · Infrastructure & MLOps",
+          "words": 4950,
+          "readingMinutes": 23
+        },
+        {
+          "slug": "11-infrastructure-and-mlops/04-finops-and-token-economics",
+          "filePath": "11-infrastructure-and-mlops/04-finops-and-token-economics.md",
+          "title": "FinOps and Token Economics",
+          "sectionId": "11-infrastructure-and-mlops",
+          "sectionTitle": "11 · Infrastructure & MLOps",
+          "words": 4132,
+          "readingMinutes": 19
+        }
+      ]
+    },
+    {
+      "id": "12-security-and-access",
+      "title": "12 · Security & Access",
+      "items": [
+        {
+          "slug": "12-security-and-access/01-llm-security",
+          "filePath": "12-security-and-access/01-llm-security.md",
+          "title": "LLM Security",
+          "sectionId": "12-security-and-access",
+          "sectionTitle": "12 · Security & Access",
+          "words": 6627,
+          "readingMinutes": 31
+        },
+        {
+          "slug": "12-security-and-access/02-access-control",
+          "filePath": "12-security-and-access/02-access-control.md",
+          "title": "Access Control for LLM Systems",
+          "sectionId": "12-security-and-access",
+          "sectionTitle": "12 · Security & Access",
+          "words": 2366,
+          "readingMinutes": 11
+        }
+      ]
+    },
+    {
+      "id": "13-reliability-and-safety",
+      "title": "13 · Reliability & Safety",
+      "items": [
+        {
+          "slug": "13-reliability-and-safety/01-guardrails",
+          "filePath": "13-reliability-and-safety/01-guardrails.md",
+          "title": "Guardrails and Safety",
+          "sectionId": "13-reliability-and-safety",
+          "sectionTitle": "13 · Reliability & Safety",
+          "words": 2396,
+          "readingMinutes": 11
+        },
+        {
+          "slug": "13-reliability-and-safety/02-ensemble-methods",
+          "filePath": "13-reliability-and-safety/02-ensemble-methods.md",
+          "title": "Ensemble Methods for LLM Reliability",
+          "sectionId": "13-reliability-and-safety",
+          "sectionTitle": "13 · Reliability & Safety",
+          "words": 2082,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "13-reliability-and-safety/03-reliability-patterns",
+          "filePath": "13-reliability-and-safety/03-reliability-patterns.md",
+          "title": "Reliability Patterns",
+          "sectionId": "13-reliability-and-safety",
+          "sectionTitle": "13 · Reliability & Safety",
+          "words": 2154,
+          "readingMinutes": 10
+        },
+        {
+          "slug": "13-reliability-and-safety/04-ai-governance-and-compliance",
+          "filePath": "13-reliability-and-safety/04-ai-governance-and-compliance.md",
+          "title": "AI Governance and Compliance",
+          "sectionId": "13-reliability-and-safety",
+          "sectionTitle": "13 · Reliability & Safety",
+          "words": 8819,
+          "readingMinutes": 41
+        }
+      ]
+    },
+    {
+      "id": "14-evaluation-and-observability",
+      "title": "14 · Evaluation & Observability",
+      "items": [
+        {
+          "slug": "14-evaluation-and-observability/01-llm-evaluation",
+          "filePath": "14-evaluation-and-observability/01-llm-evaluation.md",
+          "title": "LLM Evaluation",
+          "sectionId": "14-evaluation-and-observability",
+          "sectionTitle": "14 · Evaluation & Observability",
+          "words": 4931,
+          "readingMinutes": 23
+        },
+        {
+          "slug": "14-evaluation-and-observability/02-observability",
+          "filePath": "14-evaluation-and-observability/02-observability.md",
+          "title": "LLM Observability",
+          "sectionId": "14-evaluation-and-observability",
+          "sectionTitle": "14 · Evaluation & Observability",
+          "words": 1030,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "14-evaluation-and-observability/03-benchmarks-and-leaderboards",
+          "filePath": "14-evaluation-and-observability/03-benchmarks-and-leaderboards.md",
+          "title": "Benchmarks and Leaderboards",
+          "sectionId": "14-evaluation-and-observability",
+          "sectionTitle": "14 · Evaluation & Observability",
+          "words": 8935,
+          "readingMinutes": 41
+        }
+      ]
+    },
+    {
+      "id": "15-ai-design-patterns",
+      "title": "15 · AI Design Patterns",
+      "items": [
+        {
+          "slug": "15-ai-design-patterns/01-design-patterns",
+          "filePath": "15-ai-design-patterns/01-design-patterns.md",
+          "title": "AI Design Patterns",
+          "sectionId": "15-ai-design-patterns",
+          "sectionTitle": "15 · AI Design Patterns",
+          "words": 1520,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "15-ai-design-patterns/02-anti-patterns",
+          "filePath": "15-ai-design-patterns/02-anti-patterns.md",
+          "title": "AI Anti-Patterns",
+          "sectionId": "15-ai-design-patterns",
+          "sectionTitle": "15 · AI Design Patterns",
+          "words": 1548,
+          "readingMinutes": 8
+        }
+      ]
+    },
+    {
+      "id": "16-case-studies",
+      "title": "16 · Case Studies",
+      "items": [
+        {
+          "slug": "16-case-studies/01-enterprise-rag",
+          "filePath": "16-case-studies/01-enterprise-rag.md",
+          "title": "Case Study: Enterprise RAG System",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1259,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "16-case-studies/02-conversational-agent",
+          "filePath": "16-case-studies/02-conversational-agent.md",
+          "title": "Case Study: Customer Support Conversational Agent",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1437,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "16-case-studies/03-financial-analysis",
+          "filePath": "16-case-studies/03-financial-analysis.md",
+          "title": "Case Study: Financial Analysis with Ensemble Verification",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 982,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "16-case-studies/04-code-assistant",
+          "filePath": "16-case-studies/04-code-assistant.md",
+          "title": "Case Study: AI Code Assistant",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1319,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "16-case-studies/05-content-moderation",
+          "filePath": "16-case-studies/05-content-moderation.md",
+          "title": "Case Study: Content Moderation at Scale",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 415,
+          "readingMinutes": 2
+        },
+        {
+          "slug": "16-case-studies/06-real-time-search",
+          "filePath": "16-case-studies/06-real-time-search.md",
+          "title": "Case Study: Real-Time AI Search Engine",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 918,
+          "readingMinutes": 5
+        },
+        {
+          "slug": "16-case-studies/07-autonomous-coding-agent",
+          "filePath": "16-case-studies/07-autonomous-coding-agent.md",
+          "title": "Case Study: Autonomous Coding Agent",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 2266,
+          "readingMinutes": 11
+        },
+        {
+          "slug": "16-case-studies/08-multi-tenant-saas",
+          "filePath": "16-case-studies/08-multi-tenant-saas.md",
+          "title": "Case Study: Multi-Tenant AI SaaS Platform",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1436,
+          "readingMinutes": 7
+        },
+        {
+          "slug": "16-case-studies/09-customer-support-automation",
+          "filePath": "16-case-studies/09-customer-support-automation.md",
+          "title": "Case Study: AI-Powered Customer Support",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1153,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "16-case-studies/10-document-intelligence",
+          "filePath": "16-case-studies/10-document-intelligence.md",
+          "title": "Case Study: Document Intelligence Pipeline",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1157,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "16-case-studies/11-recommendation-engine",
+          "filePath": "16-case-studies/11-recommendation-engine.md",
+          "title": "Case Study: AI-Powered Recommendation Engine",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 784,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "16-case-studies/12-compliance-automation",
+          "filePath": "16-case-studies/12-compliance-automation.md",
+          "title": "Case Study: Regulatory Compliance Automation",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 736,
+          "readingMinutes": 4
+        },
+        {
+          "slug": "16-case-studies/13-voice-ai-healthcare",
+          "filePath": "16-case-studies/13-voice-ai-healthcare.md",
+          "title": "Case Study: Voice AI Assistant for Healthcare",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 1647,
+          "readingMinutes": 8
+        },
+        {
+          "slug": "16-case-studies/14-fraud-detection",
+          "filePath": "16-case-studies/14-fraud-detection.md",
+          "title": "Case Study: Real-Time Fraud Detection",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 639,
+          "readingMinutes": 3
+        },
+        {
+          "slug": "16-case-studies/15-knowledge-management",
+          "filePath": "16-case-studies/15-knowledge-management.md",
+          "title": "Case Study: Enterprise Knowledge Management",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 541,
+          "readingMinutes": 3
+        },
+        {
+          "slug": "16-case-studies/16-computer-use-agent-production",
+          "filePath": "16-case-studies/16-computer-use-agent-production.md",
+          "title": "Case Study: Production Computer-Use Agent",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 3390,
+          "readingMinutes": 16
+        },
+        {
+          "slug": "16-case-studies/17-multi-tenant-fine-tuning-platform",
+          "filePath": "16-case-studies/17-multi-tenant-fine-tuning-platform.md",
+          "title": "Case Study: Multi-Tenant Fine-Tuning Platform",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 3356,
+          "readingMinutes": 16
+        },
+        {
+          "slug": "16-case-studies/18-eval-gated-cicd",
+          "filePath": "16-case-studies/18-eval-gated-cicd.md",
+          "title": "Case Study: Eval-Gated CI/CD for an AI Product",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 2980,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "16-case-studies/19-customer-distillation-pipeline",
+          "filePath": "16-case-studies/19-customer-distillation-pipeline.md",
+          "title": "Case Study: Customer-Specific Distillation Pipeline",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 2770,
+          "readingMinutes": 13
+        },
+        {
+          "slug": "16-case-studies/20-mcp-knowledge-agent",
+          "filePath": "16-case-studies/20-mcp-knowledge-agent.md",
+          "title": "Case Study: Enterprise MCP Knowledge Agent",
+          "sectionId": "16-case-studies",
+          "sectionTitle": "16 · Case Studies",
+          "words": 3795,
+          "readingMinutes": 18
+        }
+      ]
+    },
+    {
+      "id": "17-tool-use-and-computer-agents",
+      "title": "17 · Tool Use & Computer Agents",
+      "items": [
+        {
+          "slug": "17-tool-use-and-computer-agents/01-tool-use-landscape",
+          "filePath": "17-tool-use-and-computer-agents/01-tool-use-landscape.md",
+          "title": "The 2026 Tool-Use and Computer Agent Landscape",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 6776,
+          "readingMinutes": 31
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/02-architecture-patterns",
+          "filePath": "17-tool-use-and-computer-agents/02-architecture-patterns.md",
+          "title": "Architecture Patterns for Tool-Use Agents",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 4129,
+          "readingMinutes": 19
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/03-openclaw-deep-dive",
+          "filePath": "17-tool-use-and-computer-agents/03-openclaw-deep-dive.md",
+          "title": "OpenClaw Deep Dive: The Open-Source Personal AI Agent",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 5731,
+          "readingMinutes": 27
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/04-computer-use-agents",
+          "filePath": "17-tool-use-and-computer-agents/04-computer-use-agents.md",
+          "title": "Computer-Use Agents",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 5241,
+          "readingMinutes": 24
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/05-building-tool-agents",
+          "filePath": "17-tool-use-and-computer-agents/05-building-tool-agents.md",
+          "title": "Building Tool-Use Agents",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 3743,
+          "readingMinutes": 18
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/06-use-cases-and-case-studies",
+          "filePath": "17-tool-use-and-computer-agents/06-use-cases-and-case-studies.md",
+          "title": "Use Cases and Case Studies for Tool-Using Agents",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 5439,
+          "readingMinutes": 25
+        },
+        {
+          "slug": "17-tool-use-and-computer-agents/07-safety-and-governance",
+          "filePath": "17-tool-use-and-computer-agents/07-safety-and-governance.md",
+          "title": "Safety and Governance for Tool-Using Agents",
+          "sectionId": "17-tool-use-and-computer-agents",
+          "sectionTitle": "17 · Tool Use & Computer Agents",
+          "words": 10125,
+          "readingMinutes": 47
+        }
+      ]
+    },
+    {
+      "id": "18-voice-and-audio-agents",
+      "title": "18 · Voice & Audio Agents",
+      "items": [
+        {
+          "slug": "18-voice-and-audio-agents/01-realtime-voice-agents",
+          "filePath": "18-voice-and-audio-agents/01-realtime-voice-agents.md",
+          "title": "Real-Time Voice Agents",
+          "sectionId": "18-voice-and-audio-agents",
+          "sectionTitle": "18 · Voice & Audio Agents",
+          "words": 7021,
+          "readingMinutes": 32
+        }
+      ]
+    },
+    {
+      "id": "19-multimodal-generation",
+      "title": "19 · Multimodal Generation",
+      "items": [
+        {
+          "slug": "19-multimodal-generation/01-multimodal-generation",
+          "filePath": "19-multimodal-generation/01-multimodal-generation.md",
+          "title": "Multimodal Generation",
+          "sectionId": "19-multimodal-generation",
+          "sectionTitle": "19 · Multimodal Generation",
+          "words": 3784,
+          "readingMinutes": 18
+        }
+      ]
+    },
+    {
+      "id": "reference-guides",
+      "title": "Reference & Deep-Dive Guides",
+      "items": [
+        {
+          "slug": "GLOSSARY",
+          "filePath": "GLOSSARY.md",
+          "title": "AI System Design Glossary",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 8174,
+          "readingMinutes": 38
+        },
+        {
+          "slug": "PATTERNS",
+          "filePath": "PATTERNS.md",
+          "title": "AI Design Patterns Quick Reference",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 1263,
+          "readingMinutes": 6
+        },
+        {
+          "slug": "RESEARCH-RADAR",
+          "filePath": "RESEARCH-RADAR.md",
+          "title": "Research Radar",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 9925,
+          "readingMinutes": 46
+        },
+        {
+          "slug": "COURSES",
+          "filePath": "COURSES.md",
+          "title": "🎓 Recommended AI Courses & Learning Paths",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 1765,
+          "readingMinutes": 9
+        },
+        {
+          "slug": "TRANSITION_GUIDE",
+          "filePath": "TRANSITION_GUIDE.md",
+          "title": "🔄 Transitioning to AI Engineering Roles",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 3050,
+          "readingMinutes": 14
+        },
+        {
+          "slug": "ai_evals_comprehensive_study_guide",
+          "filePath": "ai_evals_comprehensive_study_guide.md",
+          "title": "AI Evals For Engineers, PMs & QAs: Complete Study Guide",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 8477,
+          "readingMinutes": 39
+        },
+        {
+          "slug": "ai_evals_complete_guide_langwatch_langfuse",
+          "filePath": "ai_evals_complete_guide_langwatch_langfuse.md",
+          "title": "AI Evals For Engineers, PMs & QAs: Complete Study Guide",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 9845,
+          "readingMinutes": 45
+        },
+        {
+          "slug": "CONTRIBUTING",
+          "filePath": "CONTRIBUTING.md",
+          "title": "Contributing",
+          "sectionId": "reference-guides",
+          "sectionTitle": "Reference & Deep-Dive Guides",
+          "words": 425,
+          "readingMinutes": 2
+        }
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "slug": "",
+      "filePath": "README.md",
+      "title": "🧠 AI System Design Guide",
+      "sectionId": "overview",
+      "sectionTitle": "Start Here",
+      "words": 2876,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "00-interview-prep/README",
+      "filePath": "00-interview-prep/README.md",
+      "title": "AI System Design Interview Preparation",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 1104,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "00-interview-prep/01-question-bank",
+      "filePath": "00-interview-prep/01-question-bank.md",
+      "title": "AI System Design Interview Question Bank",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 98190,
+      "readingMinutes": 447
+    },
+    {
+      "slug": "00-interview-prep/02-answer-frameworks",
+      "filePath": "00-interview-prep/02-answer-frameworks.md",
+      "title": "Answer Frameworks for AI System Design Interviews",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 1203,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "00-interview-prep/03-common-pitfalls",
+      "filePath": "00-interview-prep/03-common-pitfalls.md",
+      "title": "Common Pitfalls in AI System Design Interviews",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 2138,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "00-interview-prep/04-whiteboard-exercises",
+      "filePath": "00-interview-prep/04-whiteboard-exercises.md",
+      "title": "Whiteboard Exercises for AI System Design",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 855,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "00-interview-prep/05-behavioral-for-ai-roles",
+      "filePath": "00-interview-prep/05-behavioral-for-ai-roles.md",
+      "title": "Behavioral Questions for AI/ML Roles",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 4516,
+      "readingMinutes": 21
+    },
+    {
+      "slug": "00-interview-prep/06-job-market-trends-2026",
+      "filePath": "00-interview-prep/06-job-market-trends-2026.md",
+      "title": "AI Job Market Trends - November 2026",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 11615,
+      "readingMinutes": 53
+    },
+    {
+      "slug": "00-interview-prep/07-faq",
+      "filePath": "00-interview-prep/07-faq.md",
+      "title": "Frequently Asked Questions: AI Engineering, RAG, and Agents",
+      "sectionId": "00-interview-prep",
+      "sectionTitle": "00 · Interview Prep",
+      "words": 6512,
+      "readingMinutes": 30
+    },
+    {
+      "slug": "01-foundations/01-llm-internals",
+      "filePath": "01-foundations/01-llm-internals.md",
+      "title": "LLM Internals",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 2780,
+      "readingMinutes": 13
+    },
+    {
+      "slug": "01-foundations/02-tokenization-deep-dive",
+      "filePath": "01-foundations/02-tokenization-deep-dive.md",
+      "title": "Tokenization Deep Dive",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 2103,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "01-foundations/03-attention-mechanisms",
+      "filePath": "01-foundations/03-attention-mechanisms.md",
+      "title": "Attention Mechanisms",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 3223,
+      "readingMinutes": 15
+    },
+    {
+      "slug": "01-foundations/04-transformer-architecture",
+      "filePath": "01-foundations/04-transformer-architecture.md",
+      "title": "Transformer Architecture",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 1800,
+      "readingMinutes": 9
+    },
+    {
+      "slug": "01-foundations/05-embeddings-and-vector-spaces",
+      "filePath": "01-foundations/05-embeddings-and-vector-spaces.md",
+      "title": "Embeddings and Vector Spaces",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 3042,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "01-foundations/06-inference-pipeline",
+      "filePath": "01-foundations/06-inference-pipeline.md",
+      "title": "Inference Pipeline",
+      "sectionId": "01-foundations",
+      "sectionTitle": "01 · Foundations",
+      "words": 2211,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "02-model-landscape/01-model-taxonomy",
+      "filePath": "02-model-landscape/01-model-taxonomy.md",
+      "title": "Model Taxonomy",
+      "sectionId": "02-model-landscape",
+      "sectionTitle": "02 · Model Landscape",
+      "words": 28386,
+      "readingMinutes": 130
+    },
+    {
+      "slug": "02-model-landscape/02-capability-assessment",
+      "filePath": "02-model-landscape/02-capability-assessment.md",
+      "title": "Capability Assessment",
+      "sectionId": "02-model-landscape",
+      "sectionTitle": "02 · Model Landscape",
+      "words": 2922,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "02-model-landscape/03-pricing-and-costs",
+      "filePath": "02-model-landscape/03-pricing-and-costs.md",
+      "title": "Pricing and Costs",
+      "sectionId": "02-model-landscape",
+      "sectionTitle": "02 · Model Landscape",
+      "words": 11258,
+      "readingMinutes": 52
+    },
+    {
+      "slug": "02-model-landscape/04-model-selection-guide",
+      "filePath": "02-model-landscape/04-model-selection-guide.md",
+      "title": "Model Selection Guide",
+      "sectionId": "02-model-landscape",
+      "sectionTitle": "02 · Model Landscape",
+      "words": 5031,
+      "readingMinutes": 23
+    },
+    {
+      "slug": "03-training-and-adaptation/01-pretraining-basics",
+      "filePath": "03-training-and-adaptation/01-pretraining-basics.md",
+      "title": "Pretraining Basics",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1302,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "03-training-and-adaptation/02-fine-tuning-strategies",
+      "filePath": "03-training-and-adaptation/02-fine-tuning-strategies.md",
+      "title": "Fine-Tuning Strategies",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1448,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "03-training-and-adaptation/03-lora-qlora-peft",
+      "filePath": "03-training-and-adaptation/03-lora-qlora-peft.md",
+      "title": "LoRA, QLoRA, and PEFT",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1000,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "03-training-and-adaptation/04-rlhf-and-dpo",
+      "filePath": "03-training-and-adaptation/04-rlhf-and-dpo.md",
+      "title": "RLHF and DPO (Alignment)",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1172,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "03-training-and-adaptation/05-knowledge-distillation",
+      "filePath": "03-training-and-adaptation/05-knowledge-distillation.md",
+      "title": "Knowledge Distillation",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1505,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "03-training-and-adaptation/06-synthetic-data-generation",
+      "filePath": "03-training-and-adaptation/06-synthetic-data-generation.md",
+      "title": "Synthetic Data Generation",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 959,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "03-training-and-adaptation/07-quantization-deep-dive",
+      "filePath": "03-training-and-adaptation/07-quantization-deep-dive.md",
+      "title": "Quantization Deep Dive",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 1655,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "03-training-and-adaptation/08-rlvr-and-reasoning-models",
+      "filePath": "03-training-and-adaptation/08-rlvr-and-reasoning-models.md",
+      "title": "Training Reasoning Models: RLVR and GRPO",
+      "sectionId": "03-training-and-adaptation",
+      "sectionTitle": "03 · Training & Adaptation",
+      "words": 4406,
+      "readingMinutes": 21
+    },
+    {
+      "slug": "04-inference-optimization/01-inference-fundamentals",
+      "filePath": "04-inference-optimization/01-inference-fundamentals.md",
+      "title": "Inference Fundamentals",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 1357,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "04-inference-optimization/02-kv-cache-and-context-caching",
+      "filePath": "04-inference-optimization/02-kv-cache-and-context-caching.md",
+      "title": "KV Cache and Context Caching",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 1170,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "04-inference-optimization/03-speculative-decoding",
+      "filePath": "04-inference-optimization/03-speculative-decoding.md",
+      "title": "Speculative Decoding",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 1573,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "04-inference-optimization/04-batching-strategies",
+      "filePath": "04-inference-optimization/04-batching-strategies.md",
+      "title": "Batching Strategies",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 1063,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "04-inference-optimization/05-paged-attention",
+      "filePath": "04-inference-optimization/05-paged-attention.md",
+      "title": "PagedAttention",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 805,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "04-inference-optimization/06-serving-infrastructure",
+      "filePath": "04-inference-optimization/06-serving-infrastructure.md",
+      "title": "Serving Infrastructure",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 5147,
+      "readingMinutes": 24
+    },
+    {
+      "slug": "04-inference-optimization/07-cost-optimization-playbook",
+      "filePath": "04-inference-optimization/07-cost-optimization-playbook.md",
+      "title": "Cost Optimization Playbook",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 2513,
+      "readingMinutes": 12
+    },
+    {
+      "slug": "04-inference-optimization/08-diffusion-llms",
+      "filePath": "04-inference-optimization/08-diffusion-llms.md",
+      "title": "Diffusion Language Models",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 2020,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "04-inference-optimization/09-on-device-and-edge-deployment",
+      "filePath": "04-inference-optimization/09-on-device-and-edge-deployment.md",
+      "title": "On-Device and Edge Deployment",
+      "sectionId": "04-inference-optimization",
+      "sectionTitle": "04 · Inference Optimization",
+      "words": 3503,
+      "readingMinutes": 16
+    },
+    {
+      "slug": "05-prompting-and-context/01-prompt-engineering-fundamentals",
+      "filePath": "05-prompting-and-context/01-prompt-engineering-fundamentals.md",
+      "title": "Prompt Engineering Fundamentals",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1483,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "05-prompting-and-context/02-few-shot-and-icl",
+      "filePath": "05-prompting-and-context/02-few-shot-and-icl.md",
+      "title": "Few-Shot and In-Context Learning (ICL)",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1067,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "05-prompting-and-context/03-chain-of-thought",
+      "filePath": "05-prompting-and-context/03-chain-of-thought.md",
+      "title": "Chain-of-Thought (CoT)",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1515,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "05-prompting-and-context/04-tree-of-thought",
+      "filePath": "05-prompting-and-context/04-tree-of-thought.md",
+      "title": "Tree-of-Thought (ToT)",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 906,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "05-prompting-and-context/05-context-engineering",
+      "filePath": "05-prompting-and-context/05-context-engineering.md",
+      "title": "Context Engineering",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 3674,
+      "readingMinutes": 17
+    },
+    {
+      "slug": "05-prompting-and-context/06-structured-generation",
+      "filePath": "05-prompting-and-context/06-structured-generation.md",
+      "title": "Structured Generation",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1317,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "05-prompting-and-context/07-prompt-optimization-dspy",
+      "filePath": "05-prompting-and-context/07-prompt-optimization-dspy.md",
+      "title": "Prompt Optimization (DSPy)",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1072,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "05-prompting-and-context/08-prompt-injection-defense",
+      "filePath": "05-prompting-and-context/08-prompt-injection-defense.md",
+      "title": "Prompt Injection and Defense",
+      "sectionId": "05-prompting-and-context",
+      "sectionTitle": "05 · Prompting & Context",
+      "words": 1768,
+      "readingMinutes": 9
+    },
+    {
+      "slug": "06-retrieval-systems/01-rag-fundamentals",
+      "filePath": "06-retrieval-systems/01-rag-fundamentals.md",
+      "title": "RAG Fundamentals",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1710,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "06-retrieval-systems/02-chunking-strategies",
+      "filePath": "06-retrieval-systems/02-chunking-strategies.md",
+      "title": "Chunking Strategies",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1132,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "06-retrieval-systems/03-embedding-models",
+      "filePath": "06-retrieval-systems/03-embedding-models.md",
+      "title": "Embedding Models",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 2174,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "06-retrieval-systems/04-vector-databases",
+      "filePath": "06-retrieval-systems/04-vector-databases.md",
+      "title": "Vector Databases",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1657,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "06-retrieval-systems/05-hybrid-search",
+      "filePath": "06-retrieval-systems/05-hybrid-search.md",
+      "title": "Hybrid Search",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1678,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "06-retrieval-systems/06-reranking-strategies",
+      "filePath": "06-retrieval-systems/06-reranking-strategies.md",
+      "title": "Reranking Strategies",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 2359,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "06-retrieval-systems/07-graph-rag",
+      "filePath": "06-retrieval-systems/07-graph-rag.md",
+      "title": "GraphRAG",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1781,
+      "readingMinutes": 9
+    },
+    {
+      "slug": "06-retrieval-systems/08-agentic-rag",
+      "filePath": "06-retrieval-systems/08-agentic-rag.md",
+      "title": "Agentic RAG",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 1663,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "06-retrieval-systems/09-advanced-retrieval-patterns",
+      "filePath": "06-retrieval-systems/09-advanced-retrieval-patterns.md",
+      "title": "Advanced Retrieval Patterns",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 888,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "06-retrieval-systems/10-contextual-retrieval",
+      "filePath": "06-retrieval-systems/10-contextual-retrieval.md",
+      "title": "Contextual Retrieval",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 2723,
+      "readingMinutes": 13
+    },
+    {
+      "slug": "06-retrieval-systems/11-late-interaction-colbert",
+      "filePath": "06-retrieval-systems/11-late-interaction-colbert.md",
+      "title": "Late Interaction & ColBERT",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 2515,
+      "readingMinutes": 12
+    },
+    {
+      "slug": "06-retrieval-systems/12-multimodal-rag",
+      "filePath": "06-retrieval-systems/12-multimodal-rag.md",
+      "title": "Multi-Modal RAG",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 3249,
+      "readingMinutes": 15
+    },
+    {
+      "slug": "06-retrieval-systems/13-rag-evaluation-patterns",
+      "filePath": "06-retrieval-systems/13-rag-evaluation-patterns.md",
+      "title": "RAG Evaluation Patterns",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 2908,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "06-retrieval-systems/14-production-rag-at-scale",
+      "filePath": "06-retrieval-systems/14-production-rag-at-scale.md",
+      "title": "Production RAG at Scale",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 4456,
+      "readingMinutes": 21
+    },
+    {
+      "slug": "06-retrieval-systems/15-data-engineering-for-ai",
+      "filePath": "06-retrieval-systems/15-data-engineering-for-ai.md",
+      "title": "Data Engineering for AI",
+      "sectionId": "06-retrieval-systems",
+      "sectionTitle": "06 · Retrieval Systems",
+      "words": 3245,
+      "readingMinutes": 15
+    },
+    {
+      "slug": "07-agentic-systems/README",
+      "filePath": "07-agentic-systems/README.md",
+      "title": "Agentic Systems",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 628,
+      "readingMinutes": 3
+    },
+    {
+      "slug": "07-agentic-systems/01-agent-fundamentals",
+      "filePath": "07-agentic-systems/01-agent-fundamentals.md",
+      "title": "Agent Fundamentals",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 1116,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "07-agentic-systems/02-reasoning-loops-react-and-beyond",
+      "filePath": "07-agentic-systems/02-reasoning-loops-react-and-beyond.md",
+      "title": "Reasoning Loops: ReAct and Beyond",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 703,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "07-agentic-systems/03-tool-use-and-mcp",
+      "filePath": "07-agentic-systems/03-tool-use-and-mcp.md",
+      "title": "Tool Use and MCP",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 10544,
+      "readingMinutes": 48
+    },
+    {
+      "slug": "07-agentic-systems/04-multi-agent-orchestration",
+      "filePath": "07-agentic-systems/04-multi-agent-orchestration.md",
+      "title": "Multi-Agent Orchestration",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 2425,
+      "readingMinutes": 12
+    },
+    {
+      "slug": "07-agentic-systems/05-agent-memory-and-state",
+      "filePath": "07-agentic-systems/05-agent-memory-and-state.md",
+      "title": "Agent Memory and State",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 5281,
+      "readingMinutes": 25
+    },
+    {
+      "slug": "07-agentic-systems/06-planning-and-decomposition",
+      "filePath": "07-agentic-systems/06-planning-and-decomposition.md",
+      "title": "Planning and Decomposition",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 1039,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "07-agentic-systems/07-error-handling-and-recovery",
+      "filePath": "07-agentic-systems/07-error-handling-and-recovery.md",
+      "title": "Error Handling and Recovery",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 1208,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "07-agentic-systems/08-human-in-the-loop-patterns",
+      "filePath": "07-agentic-systems/08-human-in-the-loop-patterns.md",
+      "title": "Human-in-the-Loop Patterns",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 2687,
+      "readingMinutes": 13
+    },
+    {
+      "slug": "07-agentic-systems/09-agentic-security-and-sandboxing",
+      "filePath": "07-agentic-systems/09-agentic-security-and-sandboxing.md",
+      "title": "Agentic Security and Sandboxing",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 5354,
+      "readingMinutes": 25
+    },
+    {
+      "slug": "07-agentic-systems/10-evaluating-agentic-systems",
+      "filePath": "07-agentic-systems/10-evaluating-agentic-systems.md",
+      "title": "Evaluating Agentic Systems",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 2335,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "07-agentic-systems/11-durable-execution",
+      "filePath": "07-agentic-systems/11-durable-execution.md",
+      "title": "Durable Execution for Long-Running Agents",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 2932,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "07-agentic-systems/12-loop-engineering",
+      "filePath": "07-agentic-systems/12-loop-engineering.md",
+      "title": "Loop Engineering",
+      "sectionId": "07-agentic-systems",
+      "sectionTitle": "07 · Agentic Systems",
+      "words": 4865,
+      "readingMinutes": 23
+    },
+    {
+      "slug": "08-memory-and-state/01-memory-architectures",
+      "filePath": "08-memory-and-state/01-memory-architectures.md",
+      "title": "Memory Architectures",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1596,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "08-memory-and-state/02-short-term-context",
+      "filePath": "08-memory-and-state/02-short-term-context.md",
+      "title": "Short-Term Context Management",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1025,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "08-memory-and-state/03-long-term-memory",
+      "filePath": "08-memory-and-state/03-long-term-memory.md",
+      "title": "Long-Term Memory",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1056,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "08-memory-and-state/04-agentic-memory-mem0",
+      "filePath": "08-memory-and-state/04-agentic-memory-mem0.md",
+      "title": "Agentic Memory with Mem0",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1030,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "08-memory-and-state/05-semantic-caching",
+      "filePath": "08-memory-and-state/05-semantic-caching.md",
+      "title": "Semantic Caching",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1219,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "08-memory-and-state/06-state-management-patterns",
+      "filePath": "08-memory-and-state/06-state-management-patterns.md",
+      "title": "State Management Patterns",
+      "sectionId": "08-memory-and-state",
+      "sectionTitle": "08 · Memory & State",
+      "words": 1176,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "09-frameworks-and-tools/01-langchain-deep-dive",
+      "filePath": "09-frameworks-and-tools/01-langchain-deep-dive.md",
+      "title": "LangChain Deep Dive",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 1537,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "09-frameworks-and-tools/02-langgraph-orchestration",
+      "filePath": "09-frameworks-and-tools/02-langgraph-orchestration.md",
+      "title": "LangGraph Orchestration",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 1080,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "09-frameworks-and-tools/03-langsmith-observability",
+      "filePath": "09-frameworks-and-tools/03-langsmith-observability.md",
+      "title": "LangSmith Observability",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 1266,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "09-frameworks-and-tools/04-llamaindex",
+      "filePath": "09-frameworks-and-tools/04-llamaindex.md",
+      "title": "LlamaIndex",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 1425,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "09-frameworks-and-tools/05-dspy",
+      "filePath": "09-frameworks-and-tools/05-dspy.md",
+      "title": "DSPy: Programming Language Models",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 1396,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "09-frameworks-and-tools/06-semantic-kernel",
+      "filePath": "09-frameworks-and-tools/06-semantic-kernel.md",
+      "title": "Semantic Kernel",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 783,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "09-frameworks-and-tools/07-autogen-crewai",
+      "filePath": "09-frameworks-and-tools/07-autogen-crewai.md",
+      "title": "Microsoft Agent Framework, CrewAI, and the Agent SDK Landscape",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 3758,
+      "readingMinutes": 18
+    },
+    {
+      "slug": "09-frameworks-and-tools/08-framework-selection-guide",
+      "filePath": "09-frameworks-and-tools/08-framework-selection-guide.md",
+      "title": "Framework Selection Guide",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 2408,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "09-frameworks-and-tools/09-claude-code",
+      "filePath": "09-frameworks-and-tools/09-claude-code.md",
+      "title": "Claude Code: The Autonomous Coding Agent",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 4182,
+      "readingMinutes": 20
+    },
+    {
+      "slug": "09-frameworks-and-tools/10-opencoderguide",
+      "filePath": "09-frameworks-and-tools/10-opencoderguide.md",
+      "title": "OpenCoder: AI Coding Agents Landscape",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 5383,
+      "readingMinutes": 25
+    },
+    {
+      "slug": "09-frameworks-and-tools/11-pydantic-ai-and-mastra",
+      "filePath": "09-frameworks-and-tools/11-pydantic-ai-and-mastra.md",
+      "title": "Pydantic AI and Mastra: Typed Agent Frameworks (2026)",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 2540,
+      "readingMinutes": 12
+    },
+    {
+      "slug": "09-frameworks-and-tools/12-navigating-framework-churn",
+      "filePath": "09-frameworks-and-tools/12-navigating-framework-churn.md",
+      "title": "Navigating Framework Churn",
+      "sectionId": "09-frameworks-and-tools",
+      "sectionTitle": "09 · Frameworks & Tools",
+      "words": 4724,
+      "readingMinutes": 22
+    },
+    {
+      "slug": "10-document-processing/01-ocr-and-layout",
+      "filePath": "10-document-processing/01-ocr-and-layout.md",
+      "title": "OCR and Layout Analysis",
+      "sectionId": "10-document-processing",
+      "sectionTitle": "10 · Document Processing",
+      "words": 2564,
+      "readingMinutes": 12
+    },
+    {
+      "slug": "11-infrastructure-and-mlops/01-llm-infrastructure",
+      "filePath": "11-infrastructure-and-mlops/01-llm-infrastructure.md",
+      "title": "LLM Infrastructure",
+      "sectionId": "11-infrastructure-and-mlops",
+      "sectionTitle": "11 · Infrastructure & MLOps",
+      "words": 5408,
+      "readingMinutes": 25
+    },
+    {
+      "slug": "11-infrastructure-and-mlops/02-cicd",
+      "filePath": "11-infrastructure-and-mlops/02-cicd.md",
+      "title": "CI/CD for LLM Applications",
+      "sectionId": "11-infrastructure-and-mlops",
+      "sectionTitle": "11 · Infrastructure & MLOps",
+      "words": 1922,
+      "readingMinutes": 9
+    },
+    {
+      "slug": "11-infrastructure-and-mlops/03-ai-gateways-and-model-routing",
+      "filePath": "11-infrastructure-and-mlops/03-ai-gateways-and-model-routing.md",
+      "title": "AI Gateways and Model Routing",
+      "sectionId": "11-infrastructure-and-mlops",
+      "sectionTitle": "11 · Infrastructure & MLOps",
+      "words": 4950,
+      "readingMinutes": 23
+    },
+    {
+      "slug": "11-infrastructure-and-mlops/04-finops-and-token-economics",
+      "filePath": "11-infrastructure-and-mlops/04-finops-and-token-economics.md",
+      "title": "FinOps and Token Economics",
+      "sectionId": "11-infrastructure-and-mlops",
+      "sectionTitle": "11 · Infrastructure & MLOps",
+      "words": 4132,
+      "readingMinutes": 19
+    },
+    {
+      "slug": "12-security-and-access/01-llm-security",
+      "filePath": "12-security-and-access/01-llm-security.md",
+      "title": "LLM Security",
+      "sectionId": "12-security-and-access",
+      "sectionTitle": "12 · Security & Access",
+      "words": 6627,
+      "readingMinutes": 31
+    },
+    {
+      "slug": "12-security-and-access/02-access-control",
+      "filePath": "12-security-and-access/02-access-control.md",
+      "title": "Access Control for LLM Systems",
+      "sectionId": "12-security-and-access",
+      "sectionTitle": "12 · Security & Access",
+      "words": 2366,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "13-reliability-and-safety/01-guardrails",
+      "filePath": "13-reliability-and-safety/01-guardrails.md",
+      "title": "Guardrails and Safety",
+      "sectionId": "13-reliability-and-safety",
+      "sectionTitle": "13 · Reliability & Safety",
+      "words": 2396,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "13-reliability-and-safety/02-ensemble-methods",
+      "filePath": "13-reliability-and-safety/02-ensemble-methods.md",
+      "title": "Ensemble Methods for LLM Reliability",
+      "sectionId": "13-reliability-and-safety",
+      "sectionTitle": "13 · Reliability & Safety",
+      "words": 2082,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "13-reliability-and-safety/03-reliability-patterns",
+      "filePath": "13-reliability-and-safety/03-reliability-patterns.md",
+      "title": "Reliability Patterns",
+      "sectionId": "13-reliability-and-safety",
+      "sectionTitle": "13 · Reliability & Safety",
+      "words": 2154,
+      "readingMinutes": 10
+    },
+    {
+      "slug": "13-reliability-and-safety/04-ai-governance-and-compliance",
+      "filePath": "13-reliability-and-safety/04-ai-governance-and-compliance.md",
+      "title": "AI Governance and Compliance",
+      "sectionId": "13-reliability-and-safety",
+      "sectionTitle": "13 · Reliability & Safety",
+      "words": 8819,
+      "readingMinutes": 41
+    },
+    {
+      "slug": "14-evaluation-and-observability/01-llm-evaluation",
+      "filePath": "14-evaluation-and-observability/01-llm-evaluation.md",
+      "title": "LLM Evaluation",
+      "sectionId": "14-evaluation-and-observability",
+      "sectionTitle": "14 · Evaluation & Observability",
+      "words": 4931,
+      "readingMinutes": 23
+    },
+    {
+      "slug": "14-evaluation-and-observability/02-observability",
+      "filePath": "14-evaluation-and-observability/02-observability.md",
+      "title": "LLM Observability",
+      "sectionId": "14-evaluation-and-observability",
+      "sectionTitle": "14 · Evaluation & Observability",
+      "words": 1030,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "14-evaluation-and-observability/03-benchmarks-and-leaderboards",
+      "filePath": "14-evaluation-and-observability/03-benchmarks-and-leaderboards.md",
+      "title": "Benchmarks and Leaderboards",
+      "sectionId": "14-evaluation-and-observability",
+      "sectionTitle": "14 · Evaluation & Observability",
+      "words": 8935,
+      "readingMinutes": 41
+    },
+    {
+      "slug": "15-ai-design-patterns/01-design-patterns",
+      "filePath": "15-ai-design-patterns/01-design-patterns.md",
+      "title": "AI Design Patterns",
+      "sectionId": "15-ai-design-patterns",
+      "sectionTitle": "15 · AI Design Patterns",
+      "words": 1520,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "15-ai-design-patterns/02-anti-patterns",
+      "filePath": "15-ai-design-patterns/02-anti-patterns.md",
+      "title": "AI Anti-Patterns",
+      "sectionId": "15-ai-design-patterns",
+      "sectionTitle": "15 · AI Design Patterns",
+      "words": 1548,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "16-case-studies/01-enterprise-rag",
+      "filePath": "16-case-studies/01-enterprise-rag.md",
+      "title": "Case Study: Enterprise RAG System",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1259,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "16-case-studies/02-conversational-agent",
+      "filePath": "16-case-studies/02-conversational-agent.md",
+      "title": "Case Study: Customer Support Conversational Agent",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1437,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "16-case-studies/03-financial-analysis",
+      "filePath": "16-case-studies/03-financial-analysis.md",
+      "title": "Case Study: Financial Analysis with Ensemble Verification",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 982,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "16-case-studies/04-code-assistant",
+      "filePath": "16-case-studies/04-code-assistant.md",
+      "title": "Case Study: AI Code Assistant",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1319,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "16-case-studies/05-content-moderation",
+      "filePath": "16-case-studies/05-content-moderation.md",
+      "title": "Case Study: Content Moderation at Scale",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 415,
+      "readingMinutes": 2
+    },
+    {
+      "slug": "16-case-studies/06-real-time-search",
+      "filePath": "16-case-studies/06-real-time-search.md",
+      "title": "Case Study: Real-Time AI Search Engine",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 918,
+      "readingMinutes": 5
+    },
+    {
+      "slug": "16-case-studies/07-autonomous-coding-agent",
+      "filePath": "16-case-studies/07-autonomous-coding-agent.md",
+      "title": "Case Study: Autonomous Coding Agent",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 2266,
+      "readingMinutes": 11
+    },
+    {
+      "slug": "16-case-studies/08-multi-tenant-saas",
+      "filePath": "16-case-studies/08-multi-tenant-saas.md",
+      "title": "Case Study: Multi-Tenant AI SaaS Platform",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1436,
+      "readingMinutes": 7
+    },
+    {
+      "slug": "16-case-studies/09-customer-support-automation",
+      "filePath": "16-case-studies/09-customer-support-automation.md",
+      "title": "Case Study: AI-Powered Customer Support",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1153,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "16-case-studies/10-document-intelligence",
+      "filePath": "16-case-studies/10-document-intelligence.md",
+      "title": "Case Study: Document Intelligence Pipeline",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1157,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "16-case-studies/11-recommendation-engine",
+      "filePath": "16-case-studies/11-recommendation-engine.md",
+      "title": "Case Study: AI-Powered Recommendation Engine",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 784,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "16-case-studies/12-compliance-automation",
+      "filePath": "16-case-studies/12-compliance-automation.md",
+      "title": "Case Study: Regulatory Compliance Automation",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 736,
+      "readingMinutes": 4
+    },
+    {
+      "slug": "16-case-studies/13-voice-ai-healthcare",
+      "filePath": "16-case-studies/13-voice-ai-healthcare.md",
+      "title": "Case Study: Voice AI Assistant for Healthcare",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 1647,
+      "readingMinutes": 8
+    },
+    {
+      "slug": "16-case-studies/14-fraud-detection",
+      "filePath": "16-case-studies/14-fraud-detection.md",
+      "title": "Case Study: Real-Time Fraud Detection",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 639,
+      "readingMinutes": 3
+    },
+    {
+      "slug": "16-case-studies/15-knowledge-management",
+      "filePath": "16-case-studies/15-knowledge-management.md",
+      "title": "Case Study: Enterprise Knowledge Management",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 541,
+      "readingMinutes": 3
+    },
+    {
+      "slug": "16-case-studies/16-computer-use-agent-production",
+      "filePath": "16-case-studies/16-computer-use-agent-production.md",
+      "title": "Case Study: Production Computer-Use Agent",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 3390,
+      "readingMinutes": 16
+    },
+    {
+      "slug": "16-case-studies/17-multi-tenant-fine-tuning-platform",
+      "filePath": "16-case-studies/17-multi-tenant-fine-tuning-platform.md",
+      "title": "Case Study: Multi-Tenant Fine-Tuning Platform",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 3356,
+      "readingMinutes": 16
+    },
+    {
+      "slug": "16-case-studies/18-eval-gated-cicd",
+      "filePath": "16-case-studies/18-eval-gated-cicd.md",
+      "title": "Case Study: Eval-Gated CI/CD for an AI Product",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 2980,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "16-case-studies/19-customer-distillation-pipeline",
+      "filePath": "16-case-studies/19-customer-distillation-pipeline.md",
+      "title": "Case Study: Customer-Specific Distillation Pipeline",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 2770,
+      "readingMinutes": 13
+    },
+    {
+      "slug": "16-case-studies/20-mcp-knowledge-agent",
+      "filePath": "16-case-studies/20-mcp-knowledge-agent.md",
+      "title": "Case Study: Enterprise MCP Knowledge Agent",
+      "sectionId": "16-case-studies",
+      "sectionTitle": "16 · Case Studies",
+      "words": 3795,
+      "readingMinutes": 18
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/01-tool-use-landscape",
+      "filePath": "17-tool-use-and-computer-agents/01-tool-use-landscape.md",
+      "title": "The 2026 Tool-Use and Computer Agent Landscape",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 6776,
+      "readingMinutes": 31
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/02-architecture-patterns",
+      "filePath": "17-tool-use-and-computer-agents/02-architecture-patterns.md",
+      "title": "Architecture Patterns for Tool-Use Agents",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 4129,
+      "readingMinutes": 19
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/03-openclaw-deep-dive",
+      "filePath": "17-tool-use-and-computer-agents/03-openclaw-deep-dive.md",
+      "title": "OpenClaw Deep Dive: The Open-Source Personal AI Agent",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 5731,
+      "readingMinutes": 27
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/04-computer-use-agents",
+      "filePath": "17-tool-use-and-computer-agents/04-computer-use-agents.md",
+      "title": "Computer-Use Agents",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 5241,
+      "readingMinutes": 24
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/05-building-tool-agents",
+      "filePath": "17-tool-use-and-computer-agents/05-building-tool-agents.md",
+      "title": "Building Tool-Use Agents",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 3743,
+      "readingMinutes": 18
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/06-use-cases-and-case-studies",
+      "filePath": "17-tool-use-and-computer-agents/06-use-cases-and-case-studies.md",
+      "title": "Use Cases and Case Studies for Tool-Using Agents",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 5439,
+      "readingMinutes": 25
+    },
+    {
+      "slug": "17-tool-use-and-computer-agents/07-safety-and-governance",
+      "filePath": "17-tool-use-and-computer-agents/07-safety-and-governance.md",
+      "title": "Safety and Governance for Tool-Using Agents",
+      "sectionId": "17-tool-use-and-computer-agents",
+      "sectionTitle": "17 · Tool Use & Computer Agents",
+      "words": 10125,
+      "readingMinutes": 47
+    },
+    {
+      "slug": "18-voice-and-audio-agents/01-realtime-voice-agents",
+      "filePath": "18-voice-and-audio-agents/01-realtime-voice-agents.md",
+      "title": "Real-Time Voice Agents",
+      "sectionId": "18-voice-and-audio-agents",
+      "sectionTitle": "18 · Voice & Audio Agents",
+      "words": 7021,
+      "readingMinutes": 32
+    },
+    {
+      "slug": "19-multimodal-generation/01-multimodal-generation",
+      "filePath": "19-multimodal-generation/01-multimodal-generation.md",
+      "title": "Multimodal Generation",
+      "sectionId": "19-multimodal-generation",
+      "sectionTitle": "19 · Multimodal Generation",
+      "words": 3784,
+      "readingMinutes": 18
+    },
+    {
+      "slug": "GLOSSARY",
+      "filePath": "GLOSSARY.md",
+      "title": "AI System Design Glossary",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 8174,
+      "readingMinutes": 38
+    },
+    {
+      "slug": "PATTERNS",
+      "filePath": "PATTERNS.md",
+      "title": "AI Design Patterns Quick Reference",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 1263,
+      "readingMinutes": 6
+    },
+    {
+      "slug": "RESEARCH-RADAR",
+      "filePath": "RESEARCH-RADAR.md",
+      "title": "Research Radar",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 9925,
+      "readingMinutes": 46
+    },
+    {
+      "slug": "COURSES",
+      "filePath": "COURSES.md",
+      "title": "🎓 Recommended AI Courses & Learning Paths",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 1765,
+      "readingMinutes": 9
+    },
+    {
+      "slug": "TRANSITION_GUIDE",
+      "filePath": "TRANSITION_GUIDE.md",
+      "title": "🔄 Transitioning to AI Engineering Roles",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 3050,
+      "readingMinutes": 14
+    },
+    {
+      "slug": "ai_evals_comprehensive_study_guide",
+      "filePath": "ai_evals_comprehensive_study_guide.md",
+      "title": "AI Evals For Engineers, PMs & QAs: Complete Study Guide",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 8477,
+      "readingMinutes": 39
+    },
+    {
+      "slug": "ai_evals_complete_guide_langwatch_langfuse",
+      "filePath": "ai_evals_complete_guide_langwatch_langfuse.md",
+      "title": "AI Evals For Engineers, PMs & QAs: Complete Study Guide",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 9845,
+      "readingMinutes": 45
+    },
+    {
+      "slug": "CONTRIBUTING",
+      "filePath": "CONTRIBUTING.md",
+      "title": "Contributing",
+      "sectionId": "reference-guides",
+      "sectionTitle": "Reference & Deep-Dive Guides",
+      "words": 425,
+      "readingMinutes": 2
+    }
+  ]
+}
